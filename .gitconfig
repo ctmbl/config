@@ -8,6 +8,7 @@
 	st = status
 	cm = commit -m
 	cma = commit --amend
+    cmf = commit --fixup
 	rb = rebase
 	rbc = rebase --continue
 	rbi = rebase --interactive
