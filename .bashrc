@@ -22,7 +22,7 @@ alias l='ls -1F'
 
 source /usr/share/bash-completion/bash_completion
 # Enable aliases completion
-source ~/.config/complete-alias.d/complete-alias
+[ -f "$HOME/.config/complete-alias.d/complete-alias" ] && . $HOME/.config/complete-alias.d/complete-alias
 
 # git aliases
 alias git-config='/usr/bin/git --git-dir=$HOME/config.git --work-tree=$HOME'
